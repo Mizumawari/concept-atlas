@@ -5,7 +5,7 @@ description: テキストのフォルダや Web サイト（URL・RSS・note）�
 
 # 概念アトラスを作る
 
-リポジトリのルートにある `AGENTS.md` の手順 1〜7 に従う。要点:
+リポジトリのルートにある `AGENTS.md` に従う。要点:
 
 1. 入力を `work/<名前>/corpus/` に用意する（フォルダはそのまま、URL は `python -m atlas fetch <URL> --out work/<名前>/corpus`、取れなければ自分で本文を取得して front matter 付き .md で保存）。
 2. `python -m atlas init work/<名前> --title "…"` → `python -m atlas build -c work/<名前>/atlas.toml` で一度全体を見る。
